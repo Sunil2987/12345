@@ -1,0 +1,455 @@
+{
+  "watchlist_name": "US Market Growth & Fundamentals Watchlist",
+  "created_date": "2025-11-16",
+  "total_instruments": 50,
+  "market_cap_distribution": {
+    "large_cap": 20,
+    "mid_cap": 20,
+    "small_cap": 10
+  },
+  "instruments": [
+    {
+      "category": "large_cap",
+      "stocks": [
+        {
+          "symbol": "MSFT",
+          "name": "Microsoft Corporation",
+          "exchange": "NASDAQ",
+          "sector": "Technology",
+          "market_cap": "Large",
+          "investment_thesis": "Cloud dominance, AI leadership, strong cash flow"
+        },
+        {
+          "symbol": "AAPL",
+          "name": "Apple Inc.",
+          "exchange": "NASDAQ",
+          "sector": "Technology",
+          "market_cap": "Large",
+          "investment_thesis": "Ecosystem strength, services growth, brand loyalty"
+        },
+        {
+          "symbol": "GOOGL",
+          "name": "Alphabet Inc.",
+          "exchange": "NASDAQ",
+          "sector": "Technology",
+          "market_cap": "Large",
+          "investment_thesis": "AI capabilities, search dominance, cloud growth"
+        },
+        {
+          "symbol": "AMZN",
+          "name": "Amazon.com Inc.",
+          "exchange": "NASDAQ",
+          "sector": "Consumer Discretionary",
+          "market_cap": "Large",
+          "investment_thesis": "E-commerce leader, AWS growth, logistics network"
+        },
+        {
+          "symbol": "NVDA",
+          "name": "NVIDIA Corporation",
+          "exchange": "NASDAQ",
+          "sector": "Technology",
+          "market_cap": "Large",
+          "investment_thesis": "AI chip leader, data center growth, gaming strength"
+        },
+        {
+          "symbol": "JPM",
+          "name": "JPMorgan Chase & Co.",
+          "exchange": "NYSE",
+          "sector": "Financials",
+          "market_cap": "Large",
+          "investment_thesis": "Banking leader, strong balance sheet, dividend growth"
+        },
+        {
+          "symbol": "JNJ",
+          "name": "Johnson & Johnson",
+          "exchange": "NYSE",
+          "sector": "Healthcare",
+          "market_cap": "Large",
+          "investment_thesis": "Diversified healthcare, pharmaceutical pipeline, dividend aristocrat"
+        },
+        {
+          "symbol": "V",
+          "name": "Visa Inc.",
+          "exchange": "NYSE",
+          "sector": "Financials",
+          "market_cap": "Large",
+          "investment_thesis": "Payment network moat, digital payment growth, cash flow"
+        },
+        {
+          "symbol": "PG",
+          "name": "Procter & Gamble",
+          "exchange": "NYSE",
+          "sector": "Consumer Staples",
+          "market_cap": "Large",
+          "investment_thesis": "Brand portfolio, pricing power, consistent dividends"
+        },
+        {
+          "symbol": "UNH",
+          "name": "UnitedHealth Group",
+          "exchange": "NYSE",
+          "sector": "Healthcare",
+          "market_cap": "Large",
+          "investment_thesis": "Healthcare services leader, Optum growth, demographic tailwinds"
+        },
+        {
+          "symbol": "HD",
+          "name": "The Home Depot",
+          "exchange": "NYSE",
+          "sector": "Consumer Discretionary",
+          "market_cap": "Large",
+          "investment_thesis": "Home improvement leader, professional growth, supply chain efficiency"
+        },
+        {
+          "symbol": "MA",
+          "name": "Mastercard Inc.",
+          "exchange": "NYSE",
+          "sector": "Financials",
+          "market_cap": "Large",
+          "investment_thesis": "Payment processing growth, international expansion, high margins"
+        },
+        {
+          "symbol": "CVX",
+          "name": "Chevron Corporation",
+          "exchange": "NYSE",
+          "sector": "Energy",
+          "market_cap": "Large",
+          "investment_thesis": "Energy transition play, strong balance sheet, dividend yield"
+        },
+        {
+          "symbol": "ABBV",
+          "name": "AbbVie Inc.",
+          "exchange": "NYSE",
+          "sector": "Healthcare",
+          "market_cap": "Large",
+          "investment_thesis": "Strong pipeline, immunology leadership, dividend growth"
+        },
+        {
+          "symbol": "CRM",
+          "name": "Salesforce Inc.",
+          "exchange": "NYSE",
+          "sector": "Technology",
+          "market_cap": "Large",
+          "investment_thesis": "CRM leader, AI integration, enterprise software growth"
+        },
+        {
+          "symbol": "COST",
+          "name": "Costco Wholesale",
+          "exchange": "NASDAQ",
+          "sector": "Consumer Staples",
+          "market_cap": "Large",
+          "investment_thesis": "Membership model, inflation resilience, consistent growth"
+        },
+        {
+          "symbol": "ADBE",
+          "name": "Adobe Inc.",
+          "exchange": "NASDAQ",
+          "sector": "Technology",
+          "market_cap": "Large",
+          "investment_thesis": "Creative software monopoly, AI tools, subscription model"
+        },
+        {
+          "symbol": "NKE",
+          "name": "Nike Inc.",
+          "exchange": "NYSE",
+          "sector": "Consumer Discretionary",
+          "market_cap": "Large",
+          "investment_thesis": "Global brand strength, DTC growth, innovation pipeline"
+        },
+        {
+          "symbol": "LLY",
+          "name": "Eli Lilly and Company",
+          "exchange": "NYSE",
+          "sector": "Healthcare",
+          "market_cap": "Large",
+          "investment_thesis": "Diabetes/obesity drugs, strong pipeline, pricing power"
+        },
+        {
+          "symbol": "CAT",
+          "name": "Caterpillar Inc.",
+          "exchange": "NYSE",
+          "sector": "Industrials",
+          "market_cap": "Large",
+          "investment_thesis": "Infrastructure spending, mining recovery, services growth"
+        }
+      ]
+    },
+    {
+      "category": "mid_cap",
+      "stocks": [
+        {
+          "symbol": "PANW",
+          "name": "Palo Alto Networks",
+          "exchange": "NASDAQ",
+          "sector": "Technology",
+          "market_cap": "Mid",
+          "investment_thesis": "Cybersecurity leader, platform consolidation, cloud security growth"
+        },
+        {
+          "symbol": "DXCM",
+          "name": "DexCom Inc.",
+          "exchange": "NASDAQ",
+          "sector": "Healthcare",
+          "market_cap": "Mid",
+          "investment_thesis": "Continuous glucose monitoring leader, diabetes growth, international expansion"
+        },
+        {
+          "symbol": "VEEV",
+          "name": "Veeva Systems",
+          "exchange": "NYSE",
+          "sector": "Healthcare Technology",
+          "market_cap": "Mid",
+          "investment_thesis": "Life sciences cloud leader, high margins, sticky customers"
+        },
+        {
+          "symbol": "MPWR",
+          "name": "Monolithic Power Systems",
+          "exchange": "NASDAQ",
+          "sector": "Technology",
+          "market_cap": "Mid",
+          "investment_thesis": "Power management solutions, data center growth, EV exposure"
+        },
+        {
+          "symbol": "HUBS",
+          "name": "HubSpot Inc.",
+          "exchange": "NYSE",
+          "sector": "Technology",
+          "market_cap": "Mid",
+          "investment_thesis": "SMB marketing platform, AI integration, international growth"
+        },
+        {
+          "symbol": "GDDY",
+          "name": "GoDaddy Inc.",
+          "exchange": "NYSE",
+          "sector": "Technology",
+          "market_cap": "Mid",
+          "investment_thesis": "Domain leader, commerce platform growth, recurring revenue"
+        },
+        {
+          "symbol": "POOL",
+          "name": "Pool Corporation",
+          "exchange": "NASDAQ",
+          "sector": "Consumer Discretionary",
+          "market_cap": "Mid",
+          "investment_thesis": "Pool supply distribution leader, replacement cycle, market consolidation"
+        },
+        {
+          "symbol": "WST",
+          "name": "West Pharmaceutical Services",
+          "exchange": "NYSE",
+          "sector": "Healthcare",
+          "market_cap": "Mid",
+          "investment_thesis": "Drug delivery systems, biologics growth, high margins"
+        },
+        {
+          "symbol": "TYL",
+          "name": "Tyler Technologies",
+          "exchange": "NYSE",
+          "sector": "Technology",
+          "market_cap": "Mid",
+          "investment_thesis": "Government software leader, cloud transition, recurring revenue"
+        },
+        {
+          "symbol": "TRMB",
+          "name": "Trimble Inc.",
+          "exchange": "NASDAQ",
+          "sector": "Technology",
+          "market_cap": "Mid",
+          "investment_thesis": "Construction technology, precision agriculture, software transition"
+        },
+        {
+          "symbol": "ENTG",
+          "name": "Entegris Inc.",
+          "exchange": "NASDAQ",
+          "sector": "Technology",
+          "market_cap": "Mid",
+          "investment_thesis": "Semiconductor materials, advanced node exposure, consolidation play"
+        },
+        {
+          "symbol": "DPZ",
+          "name": "Domino's Pizza",
+          "exchange": "NYSE",
+          "sector": "Consumer Discretionary",
+          "market_cap": "Mid",
+          "investment_thesis": "Delivery technology leader, international growth, franchise model"
+        },
+        {
+          "symbol": "ALGN",
+          "name": "Align Technology",
+          "exchange": "NASDAQ",
+          "sector": "Healthcare",
+          "market_cap": "Mid",
+          "investment_thesis": "Clear aligner leader, international expansion, teen market growth"
+        },
+        {
+          "symbol": "CHD",
+          "name": "Church & Dwight",
+          "exchange": "NYSE",
+          "sector": "Consumer Staples",
+          "market_cap": "Mid",
+          "investment_thesis": "Consumer brands portfolio, pricing power, acquisition strategy"
+        },
+        {
+          "symbol": "WSM",
+          "name": "Williams-Sonoma",
+          "exchange": "NYSE",
+          "sector": "Consumer Discretionary",
+          "market_cap": "Mid",
+          "investment_thesis": "Home furnishing brands, e-commerce strength, margin expansion"
+        },
+        {
+          "symbol": "MANH",
+          "name": "Manhattan Associates",
+          "exchange": "NASDAQ",
+          "sector": "Technology",
+          "market_cap": "Mid",
+          "investment_thesis": "Supply chain software, cloud transition, e-commerce tailwinds"
+        },
+        {
+          "symbol": "PODD",
+          "name": "Insulet Corporation",
+          "exchange": "NASDAQ",
+          "sector": "Healthcare",
+          "market_cap": "Mid",
+          "investment_thesis": "Insulin pump innovation, Type 2 diabetes expansion, Omnipod growth"
+        },
+        {
+          "symbol": "DECK",
+          "name": "Deckers Outdoor",
+          "exchange": "NYSE",
+          "sector": "Consumer Discretionary",
+          "market_cap": "Mid",
+          "investment_thesis": "UGG and HOKA brands, DTC growth, international expansion"
+        },
+        {
+          "symbol": "RPM",
+          "name": "RPM International",
+          "exchange": "NYSE",
+          "sector": "Materials",
+          "market_cap": "Mid",
+          "investment_thesis": "Specialty coatings leader, margin improvement, acquisition strategy"
+        },
+        {
+          "symbol": "GNRC",
+          "name": "Generac Holdings",
+          "exchange": "NYSE",
+          "sector": "Industrials",
+          "market_cap": "Mid",
+          "investment_thesis": "Backup power leader, energy storage growth, grid instability trends"
+        }
+      ]
+    },
+    {
+      "category": "small_cap",
+      "stocks": [
+        {
+          "symbol": "APPF",
+          "name": "AppFolio Inc.",
+          "exchange": "NASDAQ",
+          "sector": "Technology",
+          "market_cap": "Small",
+          "investment_thesis": "Property management software, AI value pricing, high growth"
+        },
+        {
+          "symbol": "KRYS",
+          "name": "Krystal Biotech",
+          "exchange": "NASDAQ",
+          "sector": "Healthcare",
+          "market_cap": "Small",
+          "investment_thesis": "Gene therapy leader, VYJUVEK launch, pipeline expansion"
+        },
+        {
+          "symbol": "BOOT",
+          "name": "Boot Barn Holdings",
+          "exchange": "NYSE",
+          "sector": "Consumer Discretionary",
+          "market_cap": "Small",
+          "investment_thesis": "Western lifestyle retailer, store expansion, omnichannel growth"
+        },
+        {
+          "symbol": "SHLS",
+          "name": "Shoals Technologies",
+          "exchange": "NASDAQ",
+          "sector": "Industrials",
+          "market_cap": "Small",
+          "investment_thesis": "Solar EBOS leader, utility-scale growth, margin expansion"
+        },
+        {
+          "symbol": "ASPN",
+          "name": "Aspen Aerogels",
+          "exchange": "NYSE",
+          "sector": "Materials",
+          "market_cap": "Small",
+          "investment_thesis": "Thermal barrier leader, EV battery safety, energy efficiency"
+        },
+        {
+          "symbol": "INTA",
+          "name": "Intapp Inc.",
+          "exchange": "NASDAQ",
+          "sector": "Technology",
+          "market_cap": "Small",
+          "investment_thesis": "Professional services software, cloud growth, AI integration"
+        },
+        {
+          "symbol": "CWAN",
+          "name": "Clearwater Analytics",
+          "exchange": "NYSE",
+          "sector": "Technology",
+          "market_cap": "Small",
+          "investment_thesis": "Investment accounting SaaS, international expansion, high retention"
+        },
+        {
+          "symbol": "ELF",
+          "name": "e.l.f. Beauty",
+          "exchange": "NYSE",
+          "sector": "Consumer Staples",
+          "market_cap": "Small",
+          "investment_thesis": "Value beauty brand, Gen Z appeal, international growth"
+        },
+        {
+          "symbol": "RYAN",
+          "name": "Ryan Specialty Holdings",
+          "exchange": "NYSE",
+          "sector": "Financials",
+          "market_cap": "Small",
+          "investment_thesis": "Specialty insurance broker, organic growth, margin expansion"
+        },
+        {
+          "symbol": "DOCN",
+          "name": "DigitalOcean Holdings",
+          "exchange": "NYSE",
+          "sector": "Technology",
+          "market_cap": "Small",
+          "investment_thesis": "Developer cloud platform, SMB focus, AI/ML services growth"
+        }
+      ]
+    }
+  ],
+  "sector_distribution": {
+    "Technology": 18,
+    "Healthcare": 8,
+    "Consumer Discretionary": 8,
+    "Financials": 5,
+    "Consumer Staples": 5,
+    "Industrials": 3,
+    "Materials": 2,
+    "Energy": 1
+  },
+  "selection_criteria": {
+    "fundamental_metrics": [
+      "Revenue growth > 10% YoY",
+      "Positive free cash flow",
+      "Strong balance sheet (low debt/equity)",
+      "ROE > 15% for mature companies",
+      "Market leadership position",
+      "Secular growth trends exposure"
+    ],
+    "growth_indicators": [
+      "TAM expansion",
+      "Market share gains",
+      "Product innovation pipeline",
+      "Geographic expansion opportunities",
+      "Margin expansion potential",
+      "Recurring revenue model"
+    ]
+  }
+}
